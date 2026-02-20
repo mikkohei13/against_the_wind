@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Against The Wind</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="menu">
+            <h1>Against The Wind</h1>
+            <div class="option-group">
+                <label>Wind Speed Variance</label>
+                <div class="option-buttons" data-option="speedVariance">
+                    <button class="option-btn selected" data-value="zero">Zero</button>
+                    <button class="option-btn" data-value="little">A Little</button>
+                    <button class="option-btn" data-value="lot">A Lot</button>
+                </div>
+            </div>
+            <div class="option-group">
+                <label>Wind Direction Variance</label>
+                <div class="option-buttons" data-option="directionVariance">
+                    <button class="option-btn selected" data-value="zero">Zero</button>
+                    <button class="option-btn" data-value="little">A Little</button>
+                    <button class="option-btn" data-value="lot">A Lot</button>
+                </div>
+            </div>
+            <div class="option-group">
+                <label>Moving Obstacles</label>
+                <div class="option-buttons" data-option="movingObstacles">
+                    <button class="option-btn selected" data-value="none">None</button>
+                    <button class="option-btn" data-value="few">Few</button>
+                    <button class="option-btn" data-value="some">Some</button>
+                    <button class="option-btn" data-value="lot">A Lot</button>
+                </div>
+            </div>
+            <button id="start-btn">Start Game</button>
+        </div>
+        <div id="win-screen" class="hidden">
+            <h1>You Win!</h1>
+            <p class="end-score"></p>
+            <p class="win-hint">Press any key or click to continue</p>
+        </div>
+        <div id="lose-screen" class="hidden">
+            <h1>You Fell Off!</h1>
+            <p class="end-score"></p>
+            <p class="lose-hint">Press any key or click to continue</p>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

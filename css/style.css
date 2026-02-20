@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0e0;
+}
+
+#game-container {
+    position: relative;
+}
+
+canvas {
+    display: block;
+    border: 2px solid #3a3a5c;
+    border-radius: 4px;
+    background: #16213e;
+}
+
+#menu,
+#win-screen,
+#lose-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(22, 33, 62, 0.92);
+    border-radius: 4px;
+}
+
+#menu h1,
+#win-screen h1,
+#lose-screen h1 {
+    font-size: 2.4rem;
+    margin-bottom: 2rem;
+    color: #e0e0e0;
+    text-shadow: 0 0 20px rgba(100, 200, 255, 0.3);
+}
+
+.option-group {
+    margin-bottom: 1.2rem;
+    text-align: center;
+}
+
+.option-group label {
+    display: block;
+    font-size: 0.85rem;
+    color: #8a8aaa;
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.option-buttons {
+    display: flex;
+    gap: 0;
+}
+
+.option-btn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    border: 1px solid #3a3a5c;
+    background: transparent;
+    color: #8a8aaa;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.option-btn:first-child {
+    border-radius: 4px 0 0 4px;
+}
+
+.option-btn:last-child {
+    border-radius: 0 4px 4px 0;
+}
+
+.option-btn:not(:first-child) {
+    border-left: none;
+}
+
+.option-btn:hover {
+    color: #c0c0d0;
+    border-color: #5a5a7c;
+}
+
+.option-btn.selected {
+    background: rgba(74, 158, 255, 0.15);
+    color: #4a9eff;
+    border-color: #4a9eff;
+}
+
+.option-btn.selected + .option-btn {
+    border-left: 1px solid #3a3a5c;
+}
+
+#start-btn {
+    padding: 14px 48px;
+    font-size: 1.2rem;
+    border: 2px solid #4a9eff;
+    border-radius: 6px;
+    background: transparent;
+    color: #4a9eff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#start-btn:hover {
+    background: #4a9eff;
+    color: #1a1a2e;
+}
+
+.end-score {
+    font-size: 1.3rem;
+    color: #ffd700;
+    margin-bottom: 1rem;
+}
+
+.win-hint,
+.lose-hint {
+    font-size: 0.95rem;
+    color: #8a8aaa;
+}
+
+.hidden {
+    display: none !important;
+}
